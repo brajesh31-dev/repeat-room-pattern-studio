@@ -1,0 +1,1 @@
+Fictional independent original surface-pattern composition studies. Eight original geometric SVGs, no copied textile pattern, commercial artwork, products, manufacturing advice or external assets. No licence grant or public release.
