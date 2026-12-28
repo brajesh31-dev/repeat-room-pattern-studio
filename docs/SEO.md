@@ -1,0 +1,2 @@
+# SEO
+The source base URL controls internal project prefixes and canonical sitemap. Eight canonical routes include individual original motif descriptions and Open Graph titles/descriptions. Custom 404 is noindex and has no canonical. The optional motif parameter initializes bench state but canonical remains the bench route. Preserve stable motif IDs. Do not add commercial product, availability, shipping or physical textile metadata: all studies are fictional.
