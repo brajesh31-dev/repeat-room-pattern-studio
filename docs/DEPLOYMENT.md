@@ -1,0 +1,2 @@
+# Deployment draft
+Configure the actual project-prefix base URL and regenerate source. The pinned Pages workflow verifies deterministic/static, model, actual application synthetic DOM, HTTP and genuine installed Chrome before artifact upload. A separate main-only Pages deploy uses only narrow pages and id-token permissions. CodeQL scans JavaScript, Python and Actions. Resolve actual findings rather than disabling checks. No release, registry, printing service or licence grant exists here.
