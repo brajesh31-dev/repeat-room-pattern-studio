@@ -1,0 +1,2 @@
+# Contributing
+Provide independent original asymmetric geometric motifs and meaningful fictional composition notes. Preserve consistent tile size, model/asset allowlist, native keyboard controls, exact repeat/reflection logic and reduced motion. Avoid actual textile production specifications, commercial artwork, copied patterns, user data or external service. Regenerate source and run all checks, documenting genuine browser evidence separately from synthetic checks.
