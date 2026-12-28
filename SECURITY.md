@@ -1,0 +1,2 @@
+# Security
+Static fictional pattern studio with no backend, credentials, storage, uploads/downloads, forms, network connections, real product transactions or media playback. The query motif is allowlisted and selects only fixed local SVG assets. Rotation/reflection values are bounded, history limited. Text is escaped in the builder; CSP blocks forms, connections and embedded objects. SVG structural tests reject embedded/nonlocal content and event handlers. Report actual defects privately with local synthetic steps; never provide personal information or bypass verification.
