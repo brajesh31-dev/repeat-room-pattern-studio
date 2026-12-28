@@ -1,0 +1,8 @@
+{
+ "base":"https://brajesh31-dev.github.io/repeat-room-pattern-studio/",
+ "motifs":[
+ {"id":"arc","number":"01","title":"Arc Field","descriptor":"Quarter-circle rhythm","summary":"A fictional surface composition of two differently sized curving fields. Rotating one tile changes which edge carries the curved mark.","note":"The geometry is independently drawn. The study is about the visual relationship between neighboring marks, not a textile printing specification or manufacturing instruction."},
+ {"id":"step","number":"02","title":"Step Field","descriptor":"Angular interval","summary":"A fictional geometric study of intersecting rectangular steps and open space. Quarter turns interrupt or align the neighbouring forms.","note":"The repeated step can form a different visual interval when the orientation changes. This drawing is an abstract original concept, not a physical product, named fabric or construction detail."},
+ {"id":"seed","number":"03","title":"Seed Field","descriptor":"Diagonal rhythm","summary":"A fictional surface arrangement of two elliptical marks and an asymmetric dot. Rotation changes the direction of the larger mark.","note":"The marks explore visual density and spacing without representing actual plant species, textile fibers or a claimed commercial product."}
+ ]
+}
